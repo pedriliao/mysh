@@ -1,0 +1,5 @@
+mkdir /home/pwdwithoutp
+ln -s /home/pwdwithoutp /home/current
+cd /home/current
+pwd
+exit

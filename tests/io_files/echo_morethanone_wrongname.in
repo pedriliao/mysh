@@ -1,0 +1,2 @@
+echo "Testing invalid variable name with ${the&firstone} ${the@secondone}"
+exit

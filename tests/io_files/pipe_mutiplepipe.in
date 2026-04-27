@@ -1,0 +1,2 @@
+echo "This is a test sentence" | tee output.txt | cat
+exit

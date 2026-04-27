@@ -1,0 +1,1 @@
+var try -s hello "echo 'hello world'"
